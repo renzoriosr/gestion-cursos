@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: gestion-cursos
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gestion_cursos_db
+    username: postgres
+    password: 123456
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.universidad: DEBUG
